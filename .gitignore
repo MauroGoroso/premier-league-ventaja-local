@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datos: se descargan y regeneran con el código
+data/raw/*.csv
+data/processed/*.csv
